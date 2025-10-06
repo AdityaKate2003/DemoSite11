@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games - EduKids</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎨 EduKids</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="lessons.html" class="nav-link">Lessons</a></li>
+                <li><a href="games.html" class="nav-link active">Games</a></li>
+                <li><a href="stories.html" class="nav-link">Stories</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>🎮 Fun Games!</h1>
+        <p>Choose a game to play!</p>
+    </section>
+
+    <section class="games-section">
+        <div class="game-selector">
+            <button class="game-btn active" data-game="quiz">Animal Quiz 🦁</button>
+            <button class="game-btn" data-game="memory">Memory Match 🧠</button>
+        </div>
+
+        <div class="game-container">
+            <div id="quizGame" class="game-panel active">
+                <div class="score-board">
+                    <div class="score">Score: <span id="quizScore">0</span></div>
+                    <button class="reset-btn" id="quizReset">Reset 🔄</button>
+                </div>
+                <div id="quizContent">
+                    <div class="question-container">
+                        <h3 id="questionText">Loading...</h3>
+                        <div class="answers-grid" id="answersGrid"></div>
+                    </div>
+                </div>
+                <div class="feedback" id="quizFeedback"></div>
+            </div>
+
+            <div id="memoryGame" class="game-panel">
+                <div class="score-board">
+                    <div class="score">Pairs Found: <span id="memoryScore">0</span></div>
+                    <button class="reset-btn" id="memoryReset">Reset 🔄</button>
+                </div>
+                <div class="memory-grid" id="memoryGrid"></div>
+                <div class="feedback" id="memoryFeedback"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>🌈 EduKids - Making Learning Fun Since 2025! 🌈</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="games.js"></script>
+</body>
+</html>

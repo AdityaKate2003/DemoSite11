@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stories - EduKids</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎨 EduKids</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="lessons.html" class="nav-link">Lessons</a></li>
+                <li><a href="games.html" class="nav-link">Games</a></li>
+                <li><a href="stories.html" class="nav-link active">Stories</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>📖 Story Time!</h1>
+        <p>Choose a story to read!</p>
+    </section>
+
+    <section class="stories-section">
+        <div class="stories-grid">
+            <div class="story-card" data-story="0">
+                <div class="story-icon">🦊</div>
+                <h3>The Clever Fox</h3>
+                <p>A smart fox learns to share</p>
+            </div>
+            <div class="story-card" data-story="1">
+                <div class="story-icon">🐰</div>
+                <h3>Bunny's Garden</h3>
+                <p>A bunny grows a beautiful garden</p>
+            </div>
+            <div class="story-card" data-story="2">
+                <div class="story-icon">🌟</div>
+                <h3>Star Friends</h3>
+                <p>Stars make new friends at night</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="story-reader" id="storyReader">
+        <div class="story-content">
+            <span class="close-story">&times;</span>
+            <div class="story-header">
+                <h2 id="storyTitle"></h2>
+            </div>
+            <div class="story-body">
+                <div class="story-illustration" id="storyIllustration"></div>
+                <p id="storyText"></p>
+            </div>
+            <div class="story-controls">
+                <button class="story-btn" id="prevPage">← Previous</button>
+                <span class="page-indicator" id="pageIndicator"></span>
+                <button class="story-btn" id="nextPage">Next →</button>
+            </div>
+            <div class="read-aloud-controls">
+                <button class="read-aloud-btn" id="readAloudBtn">🔊 Read Aloud</button>
+                <button class="stop-reading-btn" id="stopReadingBtn" style="display: none;">⏹️ Stop</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>🌈 EduKids - Making Learning Fun Since 2025! 🌈</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="stories.js"></script>
+</body>
+</html>

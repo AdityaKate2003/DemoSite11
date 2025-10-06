@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - EduKids</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎨 EduKids</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="lessons.html" class="nav-link">Lessons</a></li>
+                <li><a href="games.html" class="nav-link">Games</a></li>
+                <li><a href="stories.html" class="nav-link">Stories</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>👋 Meet Our Team!</h1>
+        <p>Say hello to the EduKids teachers!</p>
+    </section>
+
+    <section class="teachers-section">
+        <div class="teachers-grid">
+            <div class="teacher-card">
+                <div class="teacher-avatar">👩‍🏫</div>
+                <h3>Miss Sarah</h3>
+                <p>English & Reading Teacher</p>
+                <div class="teacher-quote">"Every child is special!"</div>
+            </div>
+            <div class="teacher-card">
+                <div class="teacher-avatar">👨‍🏫</div>
+                <h3>Mr. John</h3>
+                <p>Math & Science Teacher</p>
+                <div class="teacher-quote">"Learning is an adventure!"</div>
+            </div>
+            <div class="teacher-card">
+                <div class="teacher-avatar">👩‍🎨</div>
+                <h3>Miss Emma</h3>
+                <p>Art & Music Teacher</p>
+                <div class="teacher-quote">"Creativity has no limits!"</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Get in Touch!</h2>
+                <p>Parents, feel free to reach out to us!</p>
+                <div class="social-bubbles">
+                    <a href="#" class="social-bubble">
+                        <span class="social-icon">📧</span>
+                        <span class="social-text">Email</span>
+                    </a>
+                    <a href="#" class="social-bubble">
+                        <span class="social-icon">📱</span>
+                        <span class="social-text">Phone</span>
+                    </a>
+                    <a href="#" class="social-bubble">
+                        <span class="social-icon">💬</span>
+                        <span class="social-text">Chat</span>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-form-container">
+                <form class="contact-form" id="contactForm">
+                    <h3>Send us a Message!</h3>
+                    <div class="form-group">
+                        <label for="parentName">Your Name:</label>
+                        <input type="text" id="parentName" name="parentName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message 📨</button>
+                </form>
+                <div class="form-success" id="formSuccess" style="display: none;">
+                    <div class="success-icon">✅</div>
+                    <p>Thank you! We'll get back to you soon!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>🌈 EduKids - Making Learning Fun Since 2025! 🌈</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

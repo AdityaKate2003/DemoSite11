@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lessons - EduKids</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎨 EduKids</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="lessons.html" class="nav-link active">Lessons</a></li>
+                <li><a href="games.html" class="nav-link">Games</a></li>
+                <li><a href="stories.html" class="nav-link">Stories</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>📚 Fun Lessons!</h1>
+        <p>Click on any card to start learning!</p>
+    </section>
+
+    <section class="lessons-section">
+        <div class="lessons-grid">
+            <div class="lesson-card" data-category="alphabets">
+                <div class="lesson-icon">🔤</div>
+                <h3>Alphabets</h3>
+                <p>Learn A to Z!</p>
+            </div>
+            <div class="lesson-card" data-category="numbers">
+                <div class="lesson-icon">🔢</div>
+                <h3>Numbers</h3>
+                <p>Count 1 to 10!</p>
+            </div>
+            <div class="lesson-card" data-category="animals">
+                <div class="lesson-icon">🐶</div>
+                <h3>Animals</h3>
+                <p>Meet cute animals!</p>
+            </div>
+            <div class="lesson-card" data-category="colors">
+                <div class="lesson-icon">🎨</div>
+                <h3>Colors</h3>
+                <p>Learn all colors!</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="lesson-modal" id="lessonModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="lessonContent"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>🌈 EduKids - Making Learning Fun Since 2025! 🌈</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="lessons.js"></script>
+</body>
+</html>
